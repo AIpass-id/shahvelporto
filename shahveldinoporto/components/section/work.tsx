@@ -116,7 +116,7 @@ export function WorkSection() {
         </p>
 
         <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-5xl">
-          Things I build.
+          Things I Build & Learn.
         </h2>
 
         <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#4b433a]">
